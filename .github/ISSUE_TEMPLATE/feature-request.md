@@ -8,6 +8,7 @@ assignees: ''
 ---
 
 ## NEED liên quan
+
 - NEED ID:
 - Mô tả NEED:
 
@@ -16,7 +17,8 @@ assignees: ''
 ## Stakeholder được hưởng lợi
 
 ## Acceptance Criteria
-- [ ]
+
+- [ ] 
 
 ## Phân loại Kano
 
