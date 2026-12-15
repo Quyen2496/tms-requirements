@@ -1,29 +1,27 @@
-
 ---
 name: Bug Report
 about: Báo cáo lỗi hoặc hành vi không mong muốn
 title: '[BUG] '
-labels: ['bug']
-assignees: ''
+labels: bug
 ---
 
 ## Mô tả lỗi
-<!-- Mô tả ngắn gọn lỗi -->
 
-## Các bước tái hiện (Steps to Reproduce)
-1.
-2.
-3.
+## Các bước tái hiện
 
-## Hành vi mong đợi (Expected Behavior)
-<!-- Hành vi đúng theo yêu cầu -->
+1. 
+2. 
+3. 
 
-## Hành vi thực tế (Actual Behavior)
-<!-- Hành vi đang xảy ra -->
+## Hành vi mong đợi
+
+## Hành vi thực tế
 
 ## UC liên quan
-- UC ID: <!-- nếu có -->
+
+- UC ID:
 
 ## Môi trường
+
 - Browser/OS:
 - Version:
