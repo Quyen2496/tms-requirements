@@ -4,7 +4,7 @@ Repository quản lý yêu cầu cho dự án TMS, thực hành Chương 5 (Côn
 
 ## Thông tin dự án
 
-- **Sinh viên thực hiện:** Quyen2496 (điền họ tên và MSSV của bạn)
+- **Sinh viên thực hiện:** Nông Văn Quyền - DTC245200029
 - **Mô hình:** Hybrid (upfront planning + Agile/Scrum)
 - **Công cụ RM:** GitHub Issues & Projects, GitHub Actions
 - **Kanban Board:** https://github.com/users/Quyen2496/projects/1
